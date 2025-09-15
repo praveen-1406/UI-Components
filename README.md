@@ -10,7 +10,8 @@
 
 Contains configuration files for Storybook, a tool for developing UI components in isolation.
 
-- `main.js`: The main configuration file for Storybook.
+- `main.ts`: The main configuration file for Storybook.
+- `preview.ts`: Prevew file of Storybook.
 
 ### `public`
 
@@ -23,16 +24,21 @@ Holds static assets that are publicly accessible.
 The source directory where all TypeScript and React code resides.
 
 - `assets`: Contains static assets like images and icons.
-- `components`: Holds the UI components, each organized in its own directory.
-  - `Button`: A reusable button component.
-  - `Input`: A reusable input component.
+- `stories`: Holds the UI components, each organized in its own directory.
+  - `assests`: Containes images and svg files.
+  - `DataTable`: A reusable DataTable component.
+    - `DataTable.stories.ts`: Storybook file for DataTable Component.
+    - `DataTable.tsx`: Original Datatable Component.
+  - `InputField`: A reusable InputField component.
+    - `InputField.stories.ts`: Storybook file for InputField Component.
+    - `InputField.tsx`: Original InputField Component.
 - `App.tsx`: The main application file that renders the components.
 
 ### `.gitignore`
 
 Specifies which files and directories are ignored by version control.
 
-### `eslint.config.js`
+### `eslint.config.ts`
 
 Configuration file for ESLint, a tool for identifying and fixing problems in JavaScript and TypeScript code.
 
